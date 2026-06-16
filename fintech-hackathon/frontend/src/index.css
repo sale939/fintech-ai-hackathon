@@ -1,0 +1,115 @@
+:root {
+  /* Brand — red */
+  --accent:        #c41e3a;
+  --accent-2:      #e8614a;
+  --accent-3:      #2563eb;
+  --accent-border: rgba(196, 30, 58, 0.3);
+  --accent-bg:     rgba(196, 30, 58, 0.06);
+  --gradient:      linear-gradient(135deg, #c41e3a 0%, #9b1229 100%);
+
+  /* Backgrounds — white */
+  --bg:        #ffffff;
+  --bg-soft:   #f8f8f9;
+  --surface:   #ffffff;
+  --surface-2: #f2f2f4;
+  --code-bg:   #f4f4f6;
+
+  /* Text — dark */
+  --text:     #52525e;
+  --text-h:   #0f0f14;
+  --text-dim: #a1a1aa;
+
+  /* Borders / shadow */
+  --border:    #e4e4e7;
+  --social-bg: rgba(244, 244, 246, 0.8);
+  --shadow:    0 2px 8px rgba(0, 0, 0, 0.08);
+
+  /* Semantic */
+  --danger:        #dc2626;
+  --danger-bg:     #fef2f2;
+  --danger-strong: #b91c1c;
+  --success:        #16a34a;
+  --success-bg:     #f0fdf4;
+  --success-strong: #15803d;
+  --warning:        #d97706;
+  --warning-bg:     #fffbeb;
+  --warning-strong: #b45309;
+  --info:           #2563eb;
+  --info-bg:        #eff6ff;
+  --info-strong:    #1d4ed8;
+
+  /* Typography */
+  --sans:    system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono:    ui-monospace, Consolas, 'Courier New', monospace;
+
+  font: 15px/150% var(--sans);
+  letter-spacing: 0.15px;
+  color-scheme: light;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  width: 1126px;
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  border-inline: 1px solid var(--border);
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+h1 {
+  font-size: 56px;
+  letter-spacing: -1.68px;
+  margin: 32px 0;
+  @media (max-width: 1024px) {
+    font-size: 36px;
+    margin: 20px 0;
+  }
+}
+h2 {
+  font-size: 24px;
+  line-height: 118%;
+  letter-spacing: -0.24px;
+  margin: 0 0 8px;
+  @media (max-width: 1024px) {
+    font-size: 20px;
+  }
+}
+p {
+  margin: 0;
+}
+
+code,
+.counter {
+  font-family: var(--mono);
+  display: inline-flex;
+  border-radius: 4px;
+  color: var(--text-h);
+}
+
+code {
+  font-size: 15px;
+  line-height: 135%;
+  padding: 4px 8px;
+  background: var(--code-bg);
+}
